@@ -7,14 +7,15 @@
 
 ## 받기
 
-[Releases](../../releases/latest)에서 `AI-Video-Studio-Setup-<판>.exe`를 받으세요.
+- **윈도우**: [Releases](../../releases/latest)에서 `AI-Video-Studio-Setup-<판>.exe`를 받으세요.
+- **맥**: 설치 파일이 없어요. [소스 ZIP](https://drive.google.com/file/d/1lDjhcByOiXf_OFfRkXGV6Av8F_yFlkWS/view)을 받아 npm 으로 설치해요. 링크에서 [액세스 요청]을 누르고 승인 메일을 받은 뒤 내려받을 수 있어요. 순서는 [사용법](사용법.md)의 "맥에서 설치하기"에 있어요.
 
 ## 필요한 것
 
-- Windows 10·11 64비트
+- Windows 10·11 64비트 (맥은 Node.js 20 이상)
 - 인터넷 연결
 
-## 설치
+## 설치 (윈도우)
 
 1. 받은 파일을 실행해요.
 2. "Windows의 PC 보호" 창이 뜰 수 있어요(코드 서명이 없는 설치 파일이라서). **추가 정보 → 실행**을 누르세요.
@@ -25,7 +26,7 @@
 ## 쓰는 법
 
 **[사용법](사용법.md)**을 봐 주세요(화면 그림과 함께 로그인·만들기·고치기·크레딧·보안을 설명해요).
-리뷰용 계정으로 로그인하면 Google Cloud 키 없이 대본·그림·목소리를 만들 수 있어요(계정마다 정해진 크레딧 안에서).
+리뷰용 계정으로 로그인하면 Google Cloud 키 없이 대본·그림·목소리를 만들 수 있어요(한 사람 1,000원까지). 아이디는 review1 · review2 · review3 중 하나를 쓰고, 비밀번호 대신 이름을 적어요.
 
 ## 사용 허락
 
